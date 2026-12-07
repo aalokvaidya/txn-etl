@@ -11,6 +11,7 @@ pipeline {
     environment {
         PYTHON = 'python3.11'
         TARGET = 'jamesbond@skyfall'
+        DB_DSN = "${params.DB_DSN}"
     }
 
     stages {
